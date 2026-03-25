@@ -1,0 +1,47 @@
+2026-03-23T21:13:30.363418
+kali
+
+--------------------------------------------------------------------------------
+2026-03-23T21:13:36.975584
+/home/kali/c2_project
+
+--------------------------------------------------------------------------------
+2026-03-23T21:13:46.087885
+total 56
+drwxrwxr-x 14 kali kali 4096 Mar 23 21:05 .
+drwx------ 22 kali kali 4096 Mar 23 21:05 ..
+drwxrwxr-x  2 kali kali 4096 Mar 23 21:04 agents
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:17 config
+drwxrwxr-x  2 kali kali 4096 Mar 23 21:03 core
+drwxrwxr-x  2 kali kali 4096 Mar 23 21:05 downloads
+drwxrwxr-x  2 kali kali 4096 Mar 23 21:13 logs
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:14 modules
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:14 plugins
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:14 reports
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:17 scripts
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:14 static
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:14 templates
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:14 web
+
+--------------------------------------------------------------------------------
+2026-03-23T21:13:53.453691
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.1.29  netmask 255.255.255.0  broadcast 192.168.1.255
+        inet6 fe80::6643:21ee:4da9:a5c  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:63:b0:05  txqueuelen 1000  (Ethernet)
+        RX packets 99  bytes 18989 (18.5 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 73  bytes 15108 (14.7 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 733  bytes 66851 (65.2 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 733  bytes 66851 (65.2 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+
+--------------------------------------------------------------------------------

@@ -1,0 +1,22 @@
+# Core dependencies
+flask>=2.3.0
+flask-socketio>=5.3.0
+python-socketio>=5.9.0
+cryptography>=41.0.0
+
+# Post-exploitation
+pynput>=1.7.6
+pyscreenshot>=3.0
+pillow>=10.0.0
+pyautogui>=0.9.54
+
+# Reporting
+reportlab>=4.0.0
+
+# Networking
+scapy>=2.5.0
+paramiko>=3.3.0
+
+# Utilities
+pyinstaller>=5.13.0
+pyyaml>=6.0

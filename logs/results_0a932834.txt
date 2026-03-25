@@ -1,0 +1,82 @@
+2026-03-24T19:00:34.648707
+kali
+
+--------------------------------------------------------------------------------
+2026-03-24T19:00:38.384871
+Linux emna 6.18.9+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.18.9-1kali1 (2026-02-10) x86_64 GNU/Linux
+
+--------------------------------------------------------------------------------
+2026-03-24T19:00:42.598351
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.1.29  netmask 255.255.255.0  broadcast 192.168.1.255
+        inet6 fe80::6643:21ee:4da9:a5c  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:63:b0:05  txqueuelen 1000  (Ethernet)
+        RX packets 8835  bytes 3006867 (2.8 MiB)
+        RX errors 89  dropped 0  overruns 0  frame 89
+        TX packets 5042  bytes 1860292 (1.7 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 8991  bytes 1699130 (1.6 MiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 8991  bytes 1699130 (1.6 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+
+--------------------------------------------------------------------------------
+2026-03-24T19:00:48.907985
+kali
+
+--------------------------------------------------------------------------------
+2026-03-24T19:00:50.326860
+/home/kali/c2_project
+
+--------------------------------------------------------------------------------
+2026-03-24T19:00:51.582413
+total 64
+drwxrwxr-x 15 kali kali 4096 Mar 23 23:14 .
+drwx------ 22 kali kali 4096 Mar 24 18:05 ..
+drwxrwxr-x  2 kali kali 4096 Mar 24 14:07 agents
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:17 config
+drwxrwxr-x  3 kali kali 4096 Mar 23 23:14 core
+drwxrwxr-x  2 kali kali 4096 Mar 23 21:05 downloads
+drwxrwxr-x  2 kali kali 4096 Mar 24 19:00 logs
+drwxrwxr-x  3 kali kali 4096 Mar 23 22:53 modules
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:14 plugins
+drwxrwxr-x  2 kali kali 4096 Mar 24 18:13 reports
+-rw-rw-r--  1 kali kali  303 Mar 23 23:13 requirements.txt
+drwxrwxr-x  2 kali kali 4096 Mar 24 18:58 scripts
+drwxrwxr-x  2 kali kali 4096 Mar 23 23:14 ssl
+drwxrwxr-x  2 kali kali 4096 Mar 23 20:14 static
+drwxrwxr-x  2 kali kali 4096 Mar 24 18:59 templates
+drwxrwxr-x  3 kali kali 4096 Mar 24 13:57 web
+
+--------------------------------------------------------------------------------
+2026-03-24T19:00:52.821854
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.1.29  netmask 255.255.255.0  broadcast 192.168.1.255
+        inet6 fe80::6643:21ee:4da9:a5c  prefixlen 64  scopeid 0x20<link>
+        ether 08:00:27:63:b0:05  txqueuelen 1000  (Ethernet)
+        RX packets 8837  bytes 3006993 (2.8 MiB)
+        RX errors 89  dropped 0  overruns 0  frame 89
+        TX packets 5044  bytes 1860423 (1.7 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 9045  bytes 1710220 (1.6 MiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 9045  bytes 1710220 (1.6 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+
+--------------------------------------------------------------------------------
+2026-03-24T19:00:55.733155
+Linux emna 6.18.9+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.18.9-1kali1 (2026-02-10) x86_64 GNU/Linux
+
+--------------------------------------------------------------------------------
